@@ -22,10 +22,10 @@
   },
   "audit_completed": "2026-11-29",
   "counts": {
-    "foods": 156,
+    "foods": 180,
     "ingredients": 213,
-    "products": 268,
-    "total": 637
+    "products": 271,
+    "total": 664
   },
   "default_for_unlisted_item": "NOT_APPROVED",
   "evidence_tiers": {
