@@ -92,7 +92,8 @@ Dairy:
 - Raw milk, goat milk: CONDITIONAL, not fully approved.
 - Canned cod liver as a whole food: BANNED (added 2026-11-30; one portion overshoots the vitamin A limit, cod liver OIL stays APPROVED).
 - Uncured bacon as sold: BANNED (added 2026-11-30; every major label carries celery powder).
-- Wild boar: not yet verdicted; it needs a decision between CONDITIONAL (inspected commercial only, 160F) and flat BANNED.
+- Smoked bacon, including salt-only smoked: BANNED (checked 2026-11-30: real wood smoke deposits measured carcinogenic PAHs on the meat, benzo[a]pyrene about 0.9 mcg/kg in traditionally smoked bacon). The one passing bacon form is salt-only and NEVER smoked, air-dried, listed as CONDITIONAL above in the data files.
+- Wild boar: BANNED, flat (decided 2026-11-30).
 - Halibut, albacore tuna: BANNED (mercury).
 - Conventional chicken, conventional milk: BANNED.
 - All processed meats as sold (sausages, salami, summer sausage): BANNED on their labels (nitrite, dextrose/sugar, celery powder).
