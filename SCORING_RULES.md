@@ -37,6 +37,7 @@ Weight: cannot clear a banned item, however many studies the company itself ran.
 5. Health only. Taste, tradition, marketing, and nutrient marketing claims carry no weight.
 6. A banned item stays banned unless the evidence that banned it is itself shown false or fabricated.
 7. Every ingredient counts: active, base, carrier, coating, excipient, processing residue. A clean active ingredient in a banned base fails.
+7a. Packaging exemption (standing, confirmed 2026-11-30): ordinary plastic packaging alone does not fail an otherwise passing food, because plastic packaging is treated as unavoidable. This exemption is for packaging only. It does not clear plastic as an ingredient or a product form: plastic-bottled water is BANNED, phthalates are BANNED, PTFE / Teflon is BANNED, and approved waters are glass bottle only.
 8. Funding check on every study: who paid, and does the payer profit from the conclusion? Paid reviews presented as independent, ghostwriting, and undisclosed industry funding are documented in FAKE_RESEARCH.md and given no weight.
 9. Unknown stays unknown. If no honest data exists in any tier, the verdict is not APPROVED. The item is either left out (which means not approved) or marked UNKNOWN with the gap stated.
 10. No verdict is anyone's personal ruling. Every verdict is an evidence finding and must be written that way, with its tier and basis stated.
