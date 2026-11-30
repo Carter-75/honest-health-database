@@ -1,0 +1,75 @@
+{
+  "api": {
+    "check": {
+      "method": "POST",
+      "path": "/check",
+      "request": {
+        "names": [
+          "string"
+        ]
+      },
+      "response": {
+        "overall": "APPROVED|CONDITIONAL|BANNED|UNKNOWN_NOT_APPROVED",
+        "results": [
+          {
+            "basis": "string",
+            "name": "string",
+            "verdict": "APPROVED|CONDITIONAL|BANNED|UNKNOWN"
+          }
+        ]
+      }
+    }
+  },
+  "audit_completed": "2026-11-29",
+  "counts": {
+    "foods": 152,
+    "ingredients": 213,
+    "products": 267,
+    "total": 632
+  },
+  "default_for_unlisted_item": "NOT_APPROVED",
+  "evidence_tiers": {
+    "A_measured_human": {
+      "weight": "full"
+    },
+    "B_measured_nonhuman": {
+      "weight": "full_for_what_it_measures"
+    },
+    "C_self_report": {
+      "note": "Human self-reports taken as honest. A repeated pattern can support a verdict. Never present as a measured study.",
+      "weight": "real_labeled"
+    },
+    "D_modeled": {
+      "weight": "none_on_its_own"
+    },
+    "F_manufacturer_only": {
+      "weight": "cannot_clear_a_banned_item"
+    }
+  },
+  "mcp_tool": {
+    "description": "Check foods, ingredients, or products against the Honest Health Database. Returns a verdict and evidence basis per name. Unlisted items return UNKNOWN, which means not approved.",
+    "input": {
+      "names": "array of strings"
+    },
+    "name": "honest_health_check"
+  },
+  "name": "honest-health-database",
+  "product_scoring": {
+    "else": "UNKNOWN_NOT_APPROVED",
+    "else_if_all_constituents": "APPROVED",
+    "else_if_any_constituent": "CONDITIONAL",
+    "if_any_constituent": "BANNED",
+    "then_product": "APPROVED",
+    "then_product_at_most": "CONDITIONAL"
+  },
+  "rules": [
+    "dose_principle: harm at high dose counts at low dose, just slower; dilution does not clear a banned ingredient",
+    "measured_beats_modeled",
+    "irritation_is_harm",
+    "every_constituent_counts_including_base_carrier_coating_excipient",
+    "funding_check_on_every_study",
+    "unknown_is_not_approved"
+  ],
+  "scope": "human food only; pet food and infant formula rows withheld from the public edition",
+  "version": "1.0.0"
+}
