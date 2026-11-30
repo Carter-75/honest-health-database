@@ -24,8 +24,8 @@
   "counts": {
     "foods": 182,
     "ingredients": 213,
-    "products": 271,
-    "total": 666
+    "products": 272,
+    "total": 667
   },
   "default_for_unlisted_item": "NOT_APPROVED",
   "evidence_tiers": {
