@@ -22,10 +22,10 @@
   },
   "audit_completed": "2026-11-29",
   "counts": {
-    "foods": 152,
+    "foods": 156,
     "ingredients": 213,
-    "products": 267,
-    "total": 632
+    "products": 268,
+    "total": 637
   },
   "default_for_unlisted_item": "NOT_APPROVED",
   "evidence_tiers": {
@@ -70,6 +70,6 @@
     "funding_check_on_every_study",
     "unknown_is_not_approved"
   ],
-  "scope": "human food only; pet food and infant formula rows withheld from the public edition",
+  "scope": "all food: human food, pet food, and baby milk / infant formula. Nothing outside food.",
   "version": "1.0.0"
 }

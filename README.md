@@ -3,11 +3,11 @@
 A verdict database built on honest data only. Every row was independently evidence-checked in a full audit completed 2026-11-29.
 
 ## Contents (food only)
-This public edition contains human food data only. Pet food rows and infant formula rows from the source database were withheld from this edition.
-- data/foods.csv: 152 rows (50 APPROVED, 18 CONDITIONAL, 84 BANNED)
+Food means all food: human food, pet food, and baby milk / infant formula are all food and are all included. Nothing outside food is published here.
+- data/foods.csv: 156 rows (51 APPROVED, 19 CONDITIONAL, 86 BANNED)
 - data/ingredients.csv: 213 rows (37 APPROVED, 21 CONDITIONAL, 155 BANNED)
-- data/products.csv: 267 rows (27 APPROVED, 26 CONDITIONAL, 214 BANNED)
-- Total: 632 verdict rows
+- data/products.csv: 268 rows (27 APPROVED, 26 CONDITIONAL, 215 BANNED)
+- Total: 637 verdict rows
 - SCORING_RULES.md: the evidence standards every verdict rests on
 - FAKE_RESEARCH.md: research found to be retracted, paid, ghostwritten, or modeled-as-measured, given no weight
 - scoring_spec.json: machine-readable scoring rules for AI systems
