@@ -4,7 +4,7 @@ A verdict database built on honest data only. Every row was independently eviden
 
 ## Contents (food only)
 Food means all food: human food, pet food, and baby milk / infant formula are all food and are all included. Nothing outside food is published here.
-- data/foods.csv: 183 rows (54 APPROVED, 38 CONDITIONAL, 91 BANNED)
+- data/foods.csv: 183 rows (54 APPROVED, 39 CONDITIONAL, 90 BANNED)
 - data/ingredients.csv: 213 rows (37 APPROVED, 21 CONDITIONAL, 155 BANNED)
 - data/products.csv: 274 rows (32 APPROVED, 26 CONDITIONAL, 216 BANNED)
 - Total: 670 verdict rows (updated 2026-12-05 with foods 193, the homemade cinnamon roll row)
