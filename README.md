@@ -4,10 +4,10 @@ A verdict database built on honest data only. Every row was independently eviden
 
 ## Contents (food only)
 Food means all food: human food, pet food, and baby milk / infant formula are all food and are all included. Nothing outside food is published here.
-- data/foods.csv: 182 rows (54 APPROVED, 38 CONDITIONAL, 90 BANNED)
+- data/foods.csv: 183 rows (54 APPROVED, 38 CONDITIONAL, 91 BANNED)
 - data/ingredients.csv: 213 rows (37 APPROVED, 21 CONDITIONAL, 155 BANNED)
 - data/products.csv: 274 rows (32 APPROVED, 26 CONDITIONAL, 216 BANNED)
-- Total: 669 verdict rows (updated 2026-11-30 with the animal-only gap research)
+- Total: 670 verdict rows (updated 2026-12-05 with foods 193, the homemade cinnamon roll row)
 - SCORING_RULES.md: the evidence standards every verdict rests on
 - FAKE_RESEARCH.md: research found to be retracted, paid, ghostwritten, or modeled-as-measured, given no weight
 - scoring_spec.json: machine-readable scoring rules for AI systems
